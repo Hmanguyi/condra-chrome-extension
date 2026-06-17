@@ -1,0 +1,36 @@
+### Chrome Extension Setup
+
+1. **Download the extension**
+
+   * Visit: https://github.com/Hmanguyi/condra-chrome-extension
+   * Click **Code → Download ZIP**.
+   * Extract the ZIP file to a folder on your computer.
+
+2. **Open Chrome Extensions**
+
+   * Open Google Chrome.
+   * Go to `chrome://extensions/`.
+
+3. **Enable Developer Mode**
+
+   * Turn on **Developer mode** in the top-right corner.
+
+4. **Load the Extension**
+
+   * Click **Load unpacked**.
+   * Select the extracted `condra-chrome-extension` folder.
+
+5. **Pin the Extension**
+
+   * Click the puzzle-piece icon in Chrome.
+   * Pin the Condra extension for easy access.
+
+6. **Sign In**
+
+   * Open the extension and sign in with your Gmail or Outlook account.
+
+7. **Start Summarizing**
+
+   * Open your inbox and let Condra help you summarize emails and stay on top of your messages.
+
+If you run into any issues during setup, feel free to message me and I'll be happy to help.
